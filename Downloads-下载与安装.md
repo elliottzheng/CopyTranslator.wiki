@@ -1,2 +1,2 @@
 ## 项目已经迁移至[https://github.com/CopyTranslator/CopyTranslator](https://github.com/CopyTranslator/CopyTranslator)
-本页地址[https://github.com/CopyTranslator/CopyTranslator/wiki/Downloads-%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%AE%89%E8%A3%85](https://github.com/CopyTranslator/CopyTranslator/wiki/Downloads-%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%AE%89%E8%A3%85)
+本页地址[https://copytranslator.github.io/guide/download.html)
